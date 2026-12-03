@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Training Time (seconds),Best Parameters
+SVM,0.9736842105263158,1.0,0.9285714285714286,0.9629629629629629,0.6076580999651924,"{'classifier__C': 10, 'classifier__gamma': 'scale', 'classifier__kernel': 'rbf'}"

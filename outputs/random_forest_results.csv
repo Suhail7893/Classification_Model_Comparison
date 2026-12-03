@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Training Time (seconds),Best Parameters
+Random Forest,0.9736842105263158,1.0,0.9285714285714286,0.9629629629629629,24.797489500022493,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_split': 2, 'n_estimators': 100}"

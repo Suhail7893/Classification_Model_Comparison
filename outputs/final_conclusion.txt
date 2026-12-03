@@ -1,0 +1,35 @@
+
+CLASSIFICATION MODEL COMPARISON - FINAL CONCLUSION
+
+Project:
+Decision Tree vs Random Forest vs SVM
+
+Dataset:
+Breast Cancer Wisconsin Dataset
+
+Models Evaluated:
+1. Decision Tree
+2. Random Forest
+3. Support Vector Machine (SVM)
+
+Best Model Based on F1 Score:
+Random Forest
+
+Accuracy: 0.9737
+Precision: 1.0000
+Recall: 0.9286
+F1 Score: 0.9630
+
+Fastest Model:
+SVM
+
+All models were evaluated using the same training and testing
+split. Hyperparameter tuning was performed using 5-fold
+cross-validation.
+
+Final Recommendation:
+The model with the highest F1 score is the best-performing
+candidate in this experiment. However, medical classification
+requires careful evaluation of false negatives, recall,
+validation on independent data, and clinical review. This
+experiment is educational and is not a diagnostic system.
